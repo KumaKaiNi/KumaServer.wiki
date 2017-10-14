@@ -28,7 +28,7 @@
 - `!ecchi {tag?}` - Questionable image from Danbooru with an optional `tag`.
 - `!lewd {tag?}` - Explicit image from Danbooru with an optional `tag`.
 
-See the [Danbooru]() page for more information.
+See the [Danbooru](https://github.com/KumaKaiNi/KumaServer/wiki/Danbooru) page for more information.
 
 ### Coins
 
