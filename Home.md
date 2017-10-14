@@ -23,10 +23,10 @@
 ### Image
 
 - `!smug` - Random smug anime girl.
-- `!dan {tag?} {tag?}` - Image from Danbooru with two optional `tag`s.
+- `!dan {tag?} {tag?}` - Image from Danbooru with two optional `tag`s. Can only be used in NSFW or private channels.
 - `!safe {tag?}` - Safe image from Danbooru with an optional `tag`.
-- `!ecchi {tag?}` - Questionable image from Danbooru with an optional `tag`.
-- `!lewd {tag?}` - Explicit image from Danbooru with an optional `tag`.
+- `!ecchi {tag?}` - Questionable image from Danbooru with an optional `tag`. Can only be used in NSFW or private channels.
+- `!lewd {tag?}` - Explicit image from Danbooru with an optional `tag`. Can only be used in NSFW or private channels.
 
 See the [Danbooru](https://github.com/KumaKaiNi/KumaServer/wiki/Danbooru) page for more information.
 
